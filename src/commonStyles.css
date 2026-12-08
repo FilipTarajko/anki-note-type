@@ -13,7 +13,7 @@
   color: black;
   background-image: linear-gradient(to bottom right, var(--bg1), var(--bg2));
   margin-bottom: 0;
-  overflow-x: hidden;
+  overflow: hidden;
 }
 
 pre {
